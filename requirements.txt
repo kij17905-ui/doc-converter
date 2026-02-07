@@ -1,4 +1,6 @@
 flask
 docx2pdf
 openpyxl
-win32com
+fpdf
+python-docx
+
